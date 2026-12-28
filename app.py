@@ -12,8 +12,8 @@ from sklearn.metrics.pairwise import cosine_similarity
 # ----------------------------------
 
 st.set_page_config(
-    page_title="AI Resume Analyzer",
-    page_icon="📄",
+    page_title="HireSync AI",
+    page_icon="🚀",
     layout="centered"
 )
 
@@ -69,10 +69,15 @@ def extract_skills(text):
 # Application Title
 # ----------------------------------
 
-st.title("🤖 AI Resume Analyzer")
+st.title("🚀 HireSync AI")
+
+st.markdown(
+    "### Connecting Your Skills to Opportunities."
+)
 
 st.write(
-    "Upload your resume and compare it with a job description."
+    "Upload your resume, compare it with job descriptions, "
+    "and discover matching and missing skills."
 )
 
 
@@ -305,5 +310,5 @@ if st.button("🔍 Analyze Resume"):
 st.divider()
 
 st.caption(
-    "AI Resume Analyzer | Built with Python and Streamlit"
+    "HireSync AI | Built with Python, Streamlit & Scikit-learn"
 )
